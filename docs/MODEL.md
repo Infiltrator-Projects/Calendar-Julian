@@ -1,6 +1,6 @@
 # Julian Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 The reform associated with Julius Caesar established a solar year of twelve months. Early Roman practice applied intercalation irregularly. Later use also differed in when a numbered year began. The regular mathematical form here takes January as month one and extends the four-year rule in both directions.
 

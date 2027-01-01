@@ -23,3 +23,7 @@ The portable resource is `build/Julian Calendar.so`. Use `make deb` in a clean G
 ## Model boundary
 
 The familiar thirteen-day displacement is temporary. Never add a fixed number of days across all centuries. Translate the source label into a day number and decode in the destination chronology.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Julian.so` and `/System/Resources/Manuals/Calendars/Julian.pdf`. The package identifier remains `calendar-julian`.
